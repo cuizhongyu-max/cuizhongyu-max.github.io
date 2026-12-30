@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zhongyu Cui | Human Driving Behaviour &amp; Decision Modelling</title>
+<meta name="author" content="Zhongyu Cui">
+<meta name="description" content="Interactive research by Zhongyu Cui, an NTU PhD candidate exploring human driving behaviour, decision-making under uncertainty and motion prediction through interpretable machine learning, behavioural theory and inverse reinforcement learning.">
+<meta name="theme-color" content="#102a43">
+<link rel="canonical" href="https://cuizhongyu-max.github.io/">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zhongyu Cui | Human Driving Behaviour &amp; Decision Modelling">
+<meta property="og:description" content="Interactive research by Zhongyu Cui, an NTU PhD candidate exploring human driving behaviour, decision-making under uncertainty and motion prediction through interpretable machine learning, behavioural theory and inverse reinforcement learning.">
+<meta property="og:url" content="https://cuizhongyu-max.github.io/">
+<meta property="og:image" content="https://cuizhongyu-max.github.io/assets/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zhongyu Cui — one observed driving path branches into three possible futures">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zhongyu Cui | Human Driving Behaviour &amp; Decision Modelling">
+<meta name="twitter:description" content="Interactive research by Zhongyu Cui, an NTU PhD candidate exploring human driving behaviour, decision-making under uncertainty and motion prediction through interpretable machine learning, behavioural theory and inverse reinforcement learning.">
+<meta name="twitter:image" content="https://cuizhongyu-max.github.io/assets/og-preview.png">
+<link rel="stylesheet" href="./css/styles.css?v=1.0.0">
+<script type="module" src="./js/main.js?v=1.0.0"></script>
+</head>
+<body id="about"><header><nav><a class="logo" href="#about">ZC<span>.</span></a><div><a href="#about">About</a><a href="#research">Research</a><a href="#expertise">Expertise</a><a href="#publications">Publications</a><a href="#contact">Contact</a></div></nav></header>
+<main><section class="hero"><div><h1>Cui Zhongyu <span lang="zh-Hans">(崔钟予)</span></h1><h3 role="heading" aria-level="2">Human Driving Behaviour Modelling · Decision-Making · Motion Prediction</h3>
+<p>PhD Candidate in Transport Engineering<br>Nanyang Technological University, Singapore</p>
+<small>PhD thesis submitted in December 2026. Degree expected in 2027.</small>
+<p>I develop mathematical and probabilistic models to explain and predict human decision-making under uncertainty.</p>
+<p>My research combines behavioural theory, interpretable machine learning and inverse reinforcement learning to investigate how drivers evaluate alternatives, form intentions and translate decisions into motion.</p>
+<p>I am particularly interested in how intelligent systems can infer individual preferences from human demonstrations and reproduce the corresponding decision-making behaviour in new situations.</p>
+<div class="links"></div></div><div id="art"></div></section>
+<div id="vision"><span class="tag">01 / Research vision</span>
+<h2>What if an autonomous vehicle could learn to drive the way you do?</h2>
+<div class="vision-layout"><div><p>Imagine two drivers approaching the same motorway exit under identical traffic conditions. Both need to be in the exit lane before reaching the exit. One places greater emphasis on maintaining a comfortable safety margin, while the other seeks a position further ahead for potential efficiency gains.</p>
+<p>Given the same destination and constraints, why do different drivers make different choices? Could an autonomous vehicle learn to make the choices you would make?</p>
+<p>My research explores how individual preferences can be inferred from observed driving behaviour and represented in mathematical decision models, providing a foundation for future personalised autonomous driving within independently enforced safety constraints.</p></div>
+<svg id="choices" viewBox="0 0 480 370" role="img" aria-labelledby="choices-title choices-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="choices-title">Driving choices on approach to a target-lane completion boundary</title>
+<desc id="choices-desc">Traffic moves right along two parallel motorway lanes. The shaded lower lane is the target lane. A driver already in it may follow the vehicle ahead or pass it and return. A driver in the adjacent lane may enter the nearer gap or the gap further ahead. All paths end in the target lane before the dashed boundary. Colours illustrate possible preferences in these examples.</desc>
+<defs>
+<g id="motor"><rect x="-18" y="-9" width="36" height="18" rx="5"/><path fill="#173448" d="M-13 -6H9L13 -4V4L9 6H-13Z"/><rect x="-9" y="-5" width="14" height="10" rx="1.5"/><path stroke="white" stroke-width="2" d="M15 -6v4m0 4v4"/></g>
+<g id="lanes">
+<path fill="#f2f5f8" d="M0 33H480V81H0Z"/><path fill="#e0f4f0" d="M0 81H480V129H0Z"/>
+<path stroke="#b6c8cf" d="M0 33H480M0 129H480"/><path stroke="#96aeb7" stroke-dasharray="10 7" d="M0 81H480"/>
+<path stroke="#516a7d" stroke-width="2" stroke-dasharray="5 4" d="M419 30V132"/>
+<path stroke="#365a70" stroke-width="2" fill="none" d="M431 57H466L459 50M466 57L459 64"/>
+</g></defs>
+<g transform="translate(0 0)">
+<text x="3" y="21" font-weight="600">Already in the target lane</text>
+<use href="#lanes"/>
+<use href="#motor" x="222" y="105" fill="#98a9b7"/>
+<use href="#motor" x="380" y="105" fill="#98a9b7"/>
+<g stroke-width="4" fill="none" stroke-linecap="round">
+<path stroke="#245eb7" d="M36 105 C100 105 88 57 151 57 H231 C285 57 279 105 330 105"/>
+<path stroke="#00837c" d="M36 105 H162"/>
+</g>
+<circle cx="162" cy="105" r="6" fill="#00837c"/><circle cx="330" cy="105" r="6" fill="#245eb7"/>
+<use href="#motor" x="36" y="105" fill="#006864"/>
+</g>
+<g transform="translate(0 148)">
+<text x="3" y="21" font-weight="600">Approaching from an adjacent lane</text>
+<use href="#lanes"/>
+<use href="#motor" x="61" y="105" fill="#98a9b7"/>
+<use href="#motor" x="222" y="105" fill="#98a9b7"/>
+<use href="#motor" x="380" y="105" fill="#98a9b7"/>
+<g stroke-width="4" fill="none" stroke-linecap="round">
+<path stroke="#245eb7" d="M36 57 H245 C292 57 277 105 330 105"/>
+<path stroke="#00837c" d="M36 57 C104 57 98 105 162 105"/>
+</g>
+<circle cx="162" cy="105" r="6" fill="#00837c"/><circle cx="330" cy="105" r="6" fill="#245eb7"/>
+<use href="#motor" x="36" y="57" fill="#006864"/>
+</g>
+<g stroke-width="4"><path stroke="#00837c" d="M4 308H40"/><path stroke="#245eb7" d="M4 338H40"/></g>
+<text x="51" y="314">Greater emphasis on safety</text>
+<text x="51" y="344">Potential efficiency gains</text>
+</svg></div></div>
+<section id="research"><span class="tag">02 / Interactive research</span><h2>How do humans decide what to do next?</h2>
+
+<small id="research-note">These interactive demonstrations use synthetic scenarios and simplified models to illustrate the research methods.</small>
+<div id="tabs"></div><article></article></section>
+<div id="future" role="region" aria-labelledby="application-heading">
+<span class="tag">03 / Future applications</span>
+<h2 id="application-heading">One behavioural framework, two applications</h2>
+<div class="motion-model">
+<div class="motion-key" aria-hidden="true"><span>Observed behaviour</span><span>Now</span><span>Possible futures</span></div>
+<svg viewBox="0 0 720 150" role="img" aria-labelledby="motion-title motion-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="motion-title">One shared model of driving behaviour</title>
+<desc id="motion-desc">A single observed driving history leads to several possible futures. Understanding the decisions and preferences behind these actions can help predict how others may drive or imitate a particular driver's choices in new situations.</desc>
+<g fill="none" stroke-linecap="round">
+<path d="M360 5V141" stroke="#90a8b7" stroke-width="1.5" stroke-dasharray="3 6"/>
+<path d="M16 111C100 111 126 46 207 46S292 74 360 74" stroke="#102943" stroke-width="4"/>
+<g fill="#102943"><circle cx="16.00" cy="111.00" r="5"/><circle cx="69.89" cy="100.84" r="5"/><circle cx="112.62" cy="78.50" r="5"/><circle cx="154.80" cy="56.16" r="5"/><circle cx="207.00" cy="46.00" r="5"/><circle cx="255.52" cy="50.38" r="5"/><circle cx="288.38" cy="60.00" r="5"/><circle cx="318.80" cy="69.62" r="5"/></g>
+<g stroke="#658bb1" stroke-width="3">
+<path d="M360 74C494 74 538 10 704 10"/>
+<path d="M360 74C517 74 548 39 704 45"/>
+<path d="M360 74C501 74 596 89 704 75"/>
+<path d="M360 74C533 74 545 117 704 109"/>
+<path d="M360 74C508 74 539 141 704 141"/>
+</g>
+<circle cx="360" cy="74" r="10" fill="#102943" stroke="white" stroke-width="3"/>
+</g></svg>
+</div>
+<svg class="application-fork" viewBox="0 0 800 38" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke-width="1.6"><path d="M400 1C400 27 190 4 190 33" stroke="#285fa3"/><path d="M400 1C400 27 610 4 610 33" stroke="#006e70"/></g>
+<circle cx="190" cy="33" r="4" fill="#285fa3"/><circle cx="610" cy="33" r="4" fill="#006e70"/></svg>
+<div class="application-pair">
+<div><span class="tag">Prediction</span>
+<h3>An autonomous vehicle that understands others</h3>
+<p class="handover">What if your vehicle could anticipate another driver’s next move before it happens?</p>
+<p>By interpreting observed driving behaviour, an autonomous vehicle could infer the intentions of surrounding drivers, anticipate their decisions and predict how their movements may unfold under uncertainty.</p></div>
+<div><span class="tag">Imitation</span>
+<h3>An autonomous vehicle that drives like you</h3>
+<p class="handover">What if handing over control felt like you were still behind the wheel?</p>
+<p>By learning from your driving demonstrations, an autonomous vehicle could reproduce your individual decision-making preferences in new situations, reflecting your distinctive driving style while respecting safety and operational constraints.</p></div>
+</div>
+</div>
+<section id="expertise"><h2>Technical expertise</h2><div class="grid">
+<div><h3>Data Science &amp; Machine Learning</h3>Sequential data analysis, feature engineering, classification and regression, predictive modelling and interpretable machine learning.</div>
+<div><h3>Mathematical &amp; Decision Modelling</h3>Mathematical formulation of complex problems, probabilistic modelling, preference estimation and multi-criteria decision-making under uncertainty.</div>
+<div><h3>Behaviour &amp; Motion Prediction</h3>Driving behaviour modelling, trajectory generator design, driving intention inference, trajectory prediction and uncertainty quantification.</div>
+<div><h3>Scientific Computing &amp; Model Evaluation</h3>Numerical computation, algorithm development, parameter estimation and calibration, sensitivity analysis and comparative model evaluation.</div>
+</div></section>
+<section id="publications"><h2>Selected Publications</h2><ol></ol></section>
+<section id="contact"><h2>Contact</h2><div class="links"></div></section></main></body></html>
